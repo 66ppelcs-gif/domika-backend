@@ -4,7 +4,7 @@ generator client {
 
 datasource db {
   provider = "postgresql"
-  url      = "postgresql://usuario:password@host:puerto/dbname?schema=public"
+  url      = "postgresql://nesta_db_user:C3xXhTRDUqCVqSeORnwvHZK31vGfQFxU@dpg-d63c6u4hg0os73ccnm70-a/nesta_db"
 }
 
 model Casa {
